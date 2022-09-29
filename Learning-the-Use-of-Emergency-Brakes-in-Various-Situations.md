@@ -30,4 +30,3 @@ The emergency brake can lock the back tires, due to which you may lose control o
 
 Some car features have a tremendous utility that ensures your safety and security in different situations, and emergency brakes are one of them. If you know and use them well at the right time, your driving experience can be smooth, regardless of a used or new car.
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2508.0074205643045!2d-114.00235088424668!3d51.05295077956302!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53717b94532f825f%3A0xd642c57abd22b273!2sStampede%20Auto!5e0!3m2!1sen!2sin!4v1662646041208!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
